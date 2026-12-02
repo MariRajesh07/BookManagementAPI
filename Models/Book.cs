@@ -13,8 +13,8 @@ namespace BookManagementAPI.Models
         public int PublicationYear { get; set; }
         public string? PublisherLocation { get; set; }
         public string? Edition { get; set; }
-        public string? ContainerTitle { get; set; }
-        public string? PageRange { get; set; }
+        public string? ContainerTitle { get; set; } = string.Empty;
+        public string? PageRange { get; set; } = string.Empty;
         [NotMapped]
         public string MlaCitation
         {
